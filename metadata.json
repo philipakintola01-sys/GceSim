@@ -1,0 +1,5 @@
+{
+  "name": "GCESim - GCE Exam Simulator",
+  "description": "A cross-platform app that simulates the GCE exam experience with timed objective papers, practice modes, and performance analytics to help students identify and improve on their weak areas.",
+  "requestFramePermissions": []
+}
